@@ -4,7 +4,7 @@ Using a shared vocab such as DCAT carries with it all of the usual benefits of w
 
 - It borrows metadata terms such as titles, temporal and spatial information from the [[Dublin Core]] ontology.
 - It borrows entity-like terms describing things like people and organizations from the [[FOAF]] ontology.
-- It borrows attribution and provenence vocabulary terms from the [[PROV]](/vocabs/prov-vocab/) ontology.
+- It borrows attribution and provenence vocabulary terms from the [[PROV]] ontology.
 
 The DCAT vocab itself defines only around six new classes, including a `Catalog` and its associated `Resource` items. The `Resource` class is not meant to be used directly and is subclassed into more specific terms such as `Dataset`s and `DataService`s. A `Distribution` represents a downloadable version of data from within a `Dataset` (e.g. an excel file) and a `DataService` is a service that provides access to those `Distribution`s.
 
