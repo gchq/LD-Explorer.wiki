@@ -22,5 +22,3 @@ Whilst linked data does somewhat solve this problem, it has unfortunately been s
 The tool is aimed at both **experts** and **newcomers** alike. It can be used as a study aid for people wishing to learn about linked data techniques, but also as a mechanism for experts to finally be able to demonstrate these approaches in practice without having to create development environments or stand up databases.
 
 LD-Explorer has been created to address what we see as several very real problems with regards to the use of Linked Data and Knowledge Graphs in production systems. The developers of this tool consider the lack of accessible tooling, the difficulty enthusiasts and experts have in easily demonstrating and explaining these techniques and the overly-academic/overly-technical nature of the available resources to be major blockers in communicating the value of linked data to the masses. This tool has been created to address all of these issues.
-
-© [Open Government License v3](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
