@@ -25,4 +25,3 @@ You can use the Prefixes page to add or remove the prefixes available within LD 
 * They will become available in the prefix browser when importing to a local dataset.
 * They will be used to abbreviate prefixes in the UI if the **Abbreviate Common Prefixes** setting is enabled (e.g. `foaf:name` instead of `http://xmlns.com/foaf/0.1/name`)
 
-© [Open Government License v3](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
