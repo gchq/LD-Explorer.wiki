@@ -9,3 +9,4 @@
 ## Linked Data Learning Resources
 
 * [[External Resources|Resources]]
+* [[Advantages of Linked Data]]
