@@ -15,6 +15,8 @@
 
 ## Vocabulary Overviews
 
+* [[Dublin Core]]
+* [[FOAF]]
 * [[SKOS]]
 * [[PROV]]
 * [[DCAT]]
