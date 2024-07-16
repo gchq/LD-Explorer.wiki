@@ -4,6 +4,6 @@
 * [[Getting Started]]
 * [[FAQ]]
 
-## Linked Data Resources
+## Linked Data Learning Resources
 
 * [[External Resources|Resources]]
