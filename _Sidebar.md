@@ -12,7 +12,9 @@
 * [[Advantages of Linked Data]]
 * [[RDF Guide]]
 * [[RDFa Guide]]
+* [[SHACL Guide]]
 * [[Reading W3C Documents]]
+* [[Understanding Vocabularies]]
 
 ## Vocabulary Overviews
 
