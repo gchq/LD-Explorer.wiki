@@ -16,7 +16,12 @@
 ## Vocabulary Overviews
 
 * [[Dublin Core]]
+* [[Schema.org]]
+* [[ActivityStream]]
+* [[RDF Vocab]]
+* [[RDFS Vocab]]
 * [[FOAF]]
 * [[SKOS]]
 * [[PROV]]
 * [[DCAT]]
+* [[Tabular]]
