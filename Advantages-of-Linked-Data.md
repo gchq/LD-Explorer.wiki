@@ -36,7 +36,7 @@ Let’s deal with syntactical interoperability first because it’s easier to ta
 
 Semantic interoperability is slightly trickier to explain, so let’s use an example. Imagine I sent you this data with no explanation of what it represented, and you had designs on merging it together with other data:
 
-```
+```json
 [
   {
     "id": "1",
@@ -62,7 +62,7 @@ Luckily, because RDF requires nodes and edges to be named with IRIs (Internation
 
 If I’d used an RDF format such as JSONLD to represent the same data as above and added in a bit more metadata, it would look more like this…
 
-```
+```json
 {
   "@context": {
     "sdo": "https://schema.org/"
@@ -102,7 +102,7 @@ People describe RDF as flexible because the core atomic data element within an R
 
 Here’s an example – consider the following three triples – the first two lines represent "some data" and the third line represents “data about our data” (a.k.a. an ontology, or a schema):
 
-```
+```turtle
 :Luke a :Rebel .
 :Leia a :Rebel .
 :Rebel rdfs:subClassOf :Person .
@@ -110,7 +110,7 @@ Here’s an example – consider the following three triples – the first two l
 
 Now look at these three other triples, which are pretty similar but which talk about a completely different topic:
 
-```
+```turtle
 :Rust a :CompiledProgrammingLanguage .
 :CPlusPlus a :CompiledProgrammingLanguage .
 :CompiledProgrammingLanguage rdfs:subClassOf :ProgrammingLanguage .
@@ -139,7 +139,7 @@ I always feel like it’s worth knocking a bit of the wind out of this whenever 
 
 Here’s an example using the “owl” ontology language, which has an “equivalent class” axiom. We use this to describe our data, and that lets us perform some inference:
 
-```
+```turtle
 # Given
 :Frank a :Developer .
 :Bob a :Programmer .
@@ -160,7 +160,7 @@ This seems like an obvious thing to say, but in many information systems the rel
 
 The same is not the case in RDF because the relationship between things is right there in the data, explicitly defined. What this gets you, from a “user asking questions” perspective is a more context-aware search that enables users to query based on the precise relationships between things without having to understand any kind of underlying table structure. It also opens you up to using the expressive query language SPARQL, which allows users to look for patterns within graphs as well as ask more general existential questions. Here's some SPARQL that finds anyone who knows :Bob.
 
-```
+```sparql
 SELECT ?person
 WHERE { ?person :knows :Bob }
 ```
