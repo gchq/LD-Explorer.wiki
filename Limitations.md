@@ -13,5 +13,3 @@ It is important to remember that this app is currently a **prototype** and has n
 * Although tests do exist, this software is not 100% covered by unit and e2e tests (yet).
 * As this is a prototype only, the underlying code has not had too many refactoring passes and you are likely to find ways it could be improved. Whilst we did cut a few corners getting this prototype together, nothing has been cut that can't be un-cut.
 * Only open data sources are currently supported (if you are trying to interface with an endpoint that requires some form of authentication or authorisation step, you likely can't use LD explorer to do it)
-
-© [Open Government License v3](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
