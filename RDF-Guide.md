@@ -48,7 +48,7 @@ And this one is called JSON-LD:
   },
 ]
 ```
-The most popular and widely used syntax currently is Turtle due to its readability and subtlety. As well as existing as independent data, RDF can also be embedded directly into HTML pages using a syntax known as [[RDFa]] to "mark up" a page with additional semantic detail. Many popular search engines use the RDFa format to allow developers to provide machine-readable meaning to their content.
+The most popular and widely used syntax currently is Turtle due to its readability and subtlety. As well as existing as independent data, RDF can also be embedded directly into HTML pages using a syntax known as [[RDFa|RDFa Guide]] to "mark up" a page with additional semantic detail. Many popular search engines use the RDFa format to allow developers to provide machine-readable meaning to their content.
 
 The RDF standard allows for **high interoperability** - simply by choosing RDF, developers are able to combine data sources with anyone else who chose RDF, vastly simplifying the process of integrating with other systems or combining distributed data sources. The format is also very flexible, negating many of the data modelling issues that appear when creating brittle schemas within relational databases (such as the difficulty in extending or altering them).
 
