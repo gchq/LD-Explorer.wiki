@@ -12,3 +12,7 @@
 * [[Advantages of Linked Data]]
 * [[RDF Guide]]
 * [[RDFa Guide]]
+
+## Vocabulary Overviews
+
+* [[SKOS]]
