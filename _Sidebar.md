@@ -6,4 +6,4 @@
 
 ## Linked Data Resources
 
-* [[Resources|External Resources]]
+* [[External Resources|Resources]]
