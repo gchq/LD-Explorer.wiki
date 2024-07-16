@@ -4,6 +4,7 @@
 * [[Getting Started]]
 * [[FAQ]]
 * [[Limitations]]
+* [[Settings]]
 
 ## Linked Data Learning Resources
 
