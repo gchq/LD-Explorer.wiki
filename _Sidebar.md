@@ -17,7 +17,7 @@
 
 * [[Dublin Core]]
 * [[Schema.org]]
-* [[ActivityStream]]
+* [[ActivityStreams]]
 * [[RDF Vocab]]
 * [[RDFS Vocab]]
 * [[FOAF]]
