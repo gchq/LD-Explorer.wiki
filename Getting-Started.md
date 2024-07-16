@@ -62,7 +62,7 @@ There are a few reasons you might want to do this: It may be that you have run a
 1. Click **Sources** from the left hand menu, followed by the **Add Local Source** button. Call your new data source anything you like (e.g. "Persisted Data").
 2. Re-add the Sherlock Data as per above steps if it's not already an active data source. You should now have two data sources: A local one you created in the last step and the Sherlock data.
 3. Run the following SPARQL query using the SPARQL UI - it performs the inference that anyone who is an enemy of someone else therefore also `knows` that person.
-```
+```sparql
 PREFIX foaf: <http://xmlns.com/foaf/0.1/>
 PREFIX per: <http://www.perceive.net/schemas/relationship/>
 
