@@ -169,4 +169,3 @@ Notice how we don't need to name any tables or do any joins or any of that other
 
 Combine this with the interoperability piece discussed earlier and it turns out that through something as simple as “store things as triples, represent resources as IRIs” comes the ability to federate these queries across multiple data sources.
 
-© [Open Government License v3](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
