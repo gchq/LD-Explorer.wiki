@@ -10,3 +10,4 @@
 
 * [[External Resources|Resources]]
 * [[Advantages of Linked Data]]
+* [[RDF Guide]]
