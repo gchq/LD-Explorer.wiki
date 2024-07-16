@@ -6,7 +6,7 @@ Labelling the fruits of this collaboration using SKOS also allows the vocabulary
 
 This example shows a small sample of a larger vocab for describing the concept of "science" represented using some of the SKOS standards:
 
-```
+```turtle
 @prefix : <http://example.com/#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 
@@ -48,13 +48,13 @@ SKOS also includes properties for mapping concepts to one another - for example,
 
 SKOS would appear to have a lot in common with OWL, however SKOS is actually much more specific in its application and focussed purely on providing a standard around defining vocabularies, whereas the scope of OWL is limitless - in fact SKOS is _defined by_ OWL! The SKOS spec identifies a `skos:Concept` as being an OWL class (Essentially, OWL is to SKOS what JavaScript is to React):
 
-```
+```turtle
 skos:Concept rdf:typeOf owl:Class
 ```
 
 When it comes to mapping, `skos:exactMatch` would seem to serve much the purpose as `owl:sameAs` - but this is not the case. Whilst both properties identify a particular resource as being an exact match for another, `owl:sameAs` explicitly states that the two are completely interchangable during inference whilst the `skos:exactMatch` does not. Consider the two resources `:software_development` and `:software_engineering`:
 
-```
+```turtle
 :software_engineering
     a skos:Concept .
     skos:prefLabel "Software Engineering" ;
@@ -64,9 +64,9 @@ When it comes to mapping, `skos:exactMatch` would seem to serve much the purpose
     skos:prefLabel "Software Development" ;
 ```
 
-If we identifed these as being `owl:sameAs` one another, we could infer the following:
+If we identified these as being `owl:sameAs` one another, we could infer the following:
 
-```
+```turtle
 :software_development skos:prefLabel "Software Engineering" ;
 :software_engineering skos:prefLabel "Software Development" ;
 ```
