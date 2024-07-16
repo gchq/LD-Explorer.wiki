@@ -35,7 +35,7 @@ ex:bob
   ex:marriedTo ex:steve .
 ```
 And this one is called JSON-LD: 
-```
+```json
 [
   { "@id": "http://www.example.org#Person" },
   { "@id": "http://www.example.org#steve" },
