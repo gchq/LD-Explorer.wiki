@@ -53,5 +53,3 @@ The app itself is really just a user interface over the top of several existing 
 * [SPARQL.js](https://github.com/RubenVerborgh/SPARQL.js/) - a SPARQL parser for JavaScript. This is used under the hood in Comunica and for checking syntax on custom SPARQL queries.
 
 Aside from this, the app is built using [SvelteKit](https://kit.svelte.dev/) and [Tailwind](https://tailwindcss.com/) and [TypeScript](https://www.typescriptlang.org/), with the user interface mostly being built from the [ICDS component libary](https://design.sis.gov.uk/).
-
-© [Open Government License v3](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
