@@ -16,3 +16,5 @@
 ## Vocabulary Overviews
 
 * [[SKOS]]
+* [[PROV]]
+* [[DCAT]]
