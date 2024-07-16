@@ -6,7 +6,7 @@ The primary goal of schema.org was to create a common vocab that could be used t
 
 The following example shows how to use the Schema.org vocab to describe the TV show "Twin Peaks" along with its film adaptation "Fire Walk With Me".
 
-```
+```turtle
 BASE <http://www.example.com/>
 PREFIX schema: <http://schema.org/>
 
