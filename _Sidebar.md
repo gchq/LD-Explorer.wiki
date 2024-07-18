@@ -15,6 +15,7 @@
 * [[SHACL Guide]]
 * [[Reading W3C Documents]]
 * [[Understanding Vocabularies]]
+* [[Reasoning and Inference]]
 
 ## Vocabulary Overviews
 
