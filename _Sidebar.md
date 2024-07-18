@@ -9,6 +9,7 @@
 ## Linked Data Learning Resources
 
 * [[External Resources|Resources]]
+* [[Glossary of Terms]]
 * [[Advantages of Linked Data]]
 * [[RDF Guide]]
 * [[RDFa Guide]]
