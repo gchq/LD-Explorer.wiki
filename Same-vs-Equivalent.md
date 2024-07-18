@@ -13,7 +13,7 @@ The distinction is subtle but vitally important.
 
 To demonstrate the difference, consider the following example from the [Dublin Core ontology](https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_terms.ttl) representing the class of "file format":
 
-```
+```turtle
 dcterms:FileFormat
     dcterms:issued "2008-01-14"^^<http://www.w3.org/2001/XMLSchema#date> ;
     a rdfs:Class ;
@@ -25,14 +25,14 @@ dcterms:FileFormat
 
 If you were to create your own class of file format and indicate it was the `owl:sameAs` the DC one...
 
-```
+```turtle
 my:FileFormat a rdfs:Class .
 my:fileFormat owl:sameAs dcterms:Fileformat .
 ```
 
 Then a reasoner would infer, among other things, that...
 
-```
+```turtle
 my:FileFormat rdfs:isDefinedBy <http://purl.org/dc/terms/> ;
 ```
 
