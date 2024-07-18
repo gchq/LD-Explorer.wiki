@@ -27,4 +27,5 @@ Definitions for commonly used terms within the semantic web ecosystem.
 | SWRL | Semantic Web Rule Language - proposal for a sublanguage containing some, but not all, of OWL. |
 | Triple | The main data structure within RDF. A triple consists of a subject, a predicated (or property) and an object, for example 'bob (s) knows (p) dave (o)' |
 | Turtle (ttl) | A serialization syntax for RDF (one of the most popular and human-readable formats). |
+| Unique Name Assumption | The assumption that two unique IRIS must refer to two unique entities - this is not the case for `owl` reasoning - if a database contains two records representing what look like two different entities (e.g. two people) the an OWL reasoner cannot discount the possibility that they are in fact both the same person unless the data explicitly says so. |
 | URI (Uniform Resource Identifier) | A unique set of characters that identify something on the web. Similar to URLs but more general, they permit more characters and can represent more than just web pages (e.g. can be used to represent even real-world objects). |
