@@ -5,11 +5,11 @@ Definitions for commonly used terms within the semantic web ecosystem.
 | AAA Slogan | The idea that Anyone can say Anything about Anything (AAA). This is one of the central justifications for why a framework needs to exist around the collection and collation of web based knowledge. |
 | Asserted triple | A triple that was explicitly added to the graph by a user or via some data source - i.e. not inferred. |
 | Axiom | This is what facts/statements/keywords etc. are called in OWL - essentially anything that says what is true within a particular domain. |
-| Closed-World Assumption | The assumption that there is no more knowledge to find on top of what is known - e.g. if a database said someone had two brothers, you can assume that to be complete and true. |
+| Closed-World Assumption | The assumption that there is no more knowledge to find on top of what is known - e.g. if a database said someone had two brothers, you can assume that to be complete and true (i.e. there are no other brothers). |
 | Inferencing | The process by which new knowledge is generated from existing knowledge based on rules and patterns (specifically in RDF, this means new 'triples' being added based on existing triples). | 
 | Inferred triple | A triple that was added to a graph based on some inference rule. |
 | Namespace | A domain/authority used to group together a particular set of named resources - similar usage in computer programming. Used to avoid naming conflicts between organisations (e.g. foaf:Person vs dbo:Person). |
-| Open-World Assumption | The assumption that there might always be new knowledge out there to discover - e.g. if a database said someone had two brothers, you cannot discount the existence of a third. |
+| Open-World Assumption | The assumption that there might always be new knowledge out there to discover - e.g. if a database said someone had two brothers, you cannot discount the existence of more brothers. |
 | OWL (Web Ontology Language) | A set of classes and properties used for describing RDF data. Much richer and more expressive than RDFS. |
 | OWL DL (Web Ontology Language Description Logic) | Limited dialect of OWL that does not implement the whole feature set - provides maximum expressiveness but with certain restrictions applied to maintain computational completeness/decidability. |
 | OWL lite (Web Ontology Language lite) | Limited dialect of OWL that does not implement the whole feature set - primarily implements class heiracy and simple constratints only. |
