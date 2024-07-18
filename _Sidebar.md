@@ -16,6 +16,7 @@
 * [[Reading W3C Documents]]
 * [[Understanding Vocabularies]]
 * [[Reasoning and Inference]]
+* [[Same vs Equivalent]]
 
 ## Vocabulary Overviews
 
