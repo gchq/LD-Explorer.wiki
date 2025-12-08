@@ -14,11 +14,11 @@ Take the following constructs within the python standard library.
 
 | Python Construct |	Ordered?|	Distinct Items?|	Mutable?|
 | -- | -- | -- | -- |
-| List |	Yes |	No |	Yes |
-| Tuple |	Yes |	No |	No |
-| Range |	Yes |	Yes |	No |
-| Set | 	No |	Yes |	Yes |
-| FrozenSet |	No |	Yes |	No |
+| `List` |	Yes |	No |	Yes |
+| `Tuple` |	Yes |	No |	No |
+| `Range` |	Yes |	Yes |	No |
+| `Set` | 	No |	Yes |	Yes |
+| `FrozenSet` |	No |	Yes |	No |
 
 As an aside, the distinction here between sets and lists is important. Sets are mathematical constructs which where order and uniqueness are disregarded entirely - observe the behavior of the python set object…
 
