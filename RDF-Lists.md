@@ -1,6 +1,6 @@
 There's a regularly heard belief within the developer community that RDF is “not being very good at representing lists” - and whilst this isn't necessarily true, it is easy to see why some people might reach that conclusion if they are coming in with an application-centric mindset.  This article summarises the various ways that lists can be represented in RDF and dives into the pros and cons of each approach, contrasting this with what software engineers normally expect when they use list-like functionality.
 
-## What is a list?
+## What is a list?
 
 Making a statement about the capabilities of RDF relating to lists requires us first to explore what we mean by a "list" because lists themselves are not a formally defined construct - we will do this through the lens of computer programming. Whilst most people would agree that lists are “collections of items”, there is also nuance within that definition, such as...
 
