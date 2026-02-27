@@ -19,6 +19,7 @@
 * [[Understanding Vocabularies]]
 * [[Reasoning and Inference]]
 * [[Same vs Equivalent]]
+* [[RDF 1.2]]
 
 ## Vocabulary Overviews
 
