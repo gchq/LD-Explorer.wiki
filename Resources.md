@@ -1,10 +1,12 @@
 ## Links
 
 * **[Linked Data Patterns](https://patterns.dataincubator.org/)** (Dodds, Davis) - A pattern catalogue for modelling, publishing, and consuming Linked Data.
+* **[Data-Centric Manifesto](https://datacentricmanifesto.org/) - a set of data centric principles that are closely related to the value of RDF data.
 
 ## Books
 
 * **Semantic Web for the Working Ontologist** (Allenmang, Hendler) - an excellent introduction to the world of the semantic web and technologies such as SPARQL and RDF.
+* ** The Data-Centric Revolution: Restoring Sanity to Enterprise Information Systems** (McComb)
 
 ## Papers
 
