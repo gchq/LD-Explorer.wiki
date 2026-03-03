@@ -1,7 +1,7 @@
 ## Links
 
 * **[Linked Data Patterns](https://patterns.dataincubator.org/)** (Dodds, Davis) - A pattern catalogue for modelling, publishing, and consuming Linked Data.
-* **[Data-Centric Manifesto](https://datacentricmanifesto.org/) - a set of data centric principles that are closely related to the value of RDF data.
+* **[Data-Centric Manifesto](https://datacentricmanifesto.org/)** - a set of data centric principles that are closely related to the value of RDF data.
 
 ## Books
 
