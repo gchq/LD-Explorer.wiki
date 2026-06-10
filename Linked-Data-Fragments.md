@@ -1,4 +1,3 @@
-# Linked Data Fragments
 SPARQL endpoints are expensive to run.  And generally have low availability.
 
 The other alternative is to serve you triples as flat files, but these can be hard to fit in memory.
@@ -7,7 +6,7 @@ Linked Data Fragments provides a specificaiton that aims for the space between t
 
 The Linked Data Fragments specification is in draft and is under active development
 
-## Resources
+# Resources
 
 - [Linked data fragments homepage](https://linkeddatafragments.org/)
 - [Linked data fragments spec](https://linkeddatafragments.org/specification/linked-data-fragments/)
@@ -16,22 +15,22 @@ The Linked Data Fragments specification is in draft and is under active developm
 - [Example software](https://linkeddatafragments.org/software/)
 - [Comunica](https://comunica.dev/)
 
-## How it works
+# How it works
 With a SPARQL enpdoint, you send a SPARQL query to a server, this is interpreted, executed and the results sent to you.
 
 With Linked Data Fragments, the SPARQL execution happens in the client (think a library running on your computer).  This client takes your query then it requests the data that is needs to meet the requirements of the SPARQL query.  This means that more data than is needed by the user is requested from the server, but the request itself is very quick to execute on the server....this reduces the compute load on the server at the expense of additional data transfer.
 
-## See it working in LD Explorer
+# See it working in LD Explorer
 In LD Explorer goto "Sources -> Catalog -> DBPedia (TPF endpoint)"
 
-## Practical implementation of a Linked Data Fragment server
+# Practical implementation of a Linked Data Fragment server
 W3C specifications can be a bit tricky to read until you are used to them, but essentially you need to do a few things.
 
 1. Return paged triples (or quads), based on a simple filter that allows the client to specify Subject, Predicate, Object (,Graph)
 2. With the triples, return metadata that allows the client to navigate the results
 3. If no filter is specified return the first page of results with no filter and appropriate metadata
 
-### What does a response look like
+## What does a response look like
 Your response will need to include various parts...
 
 Any prefixes you use (optional)
@@ -110,14 +109,14 @@ Actual data triples
         foaf:name  "Alice" .
 ```
 
-### Comunica quirks
+## Comunica quirks
 Comunica is a knowledge graph querying framework, it is what sits under the LD-Explorer UI.
 
 Comunica makes some performance optimisations that are not quite compliant with the specifications.  This means that the order of the triples in the metadata section is important (the order in the examples works).  And you need some of the optional components from the spec (again what is in the example works).
 
 Without these, it'll still work, but your metadata triples will get mixed in with your data by the client.
 
-### Complete examples
+## Complete examples
 
 With a query string
 ```trig
